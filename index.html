@@ -339,6 +339,24 @@
       color: var(--line);
     }
 
+    .day-link {
+      display: inline-block;
+      margin-top: 7px;
+      font-size: 8.5px;
+      letter-spacing: 0.06em;
+      color: var(--red);
+      text-decoration: none;
+      border-bottom: 1px solid var(--red);
+      padding-bottom: 1px;
+      white-space: nowrap;
+    }
+
+    .day-link:hover {
+      background: var(--red);
+      color: var(--paper);
+      border-color: var(--red);
+    }
+
     .date-cell .weather.wait {
       display: block;
       font-size: 9.5px;
@@ -710,6 +728,7 @@
       .date-cell .weather .wx-ic { font-size: 7.5px; }
       .date-cell .weather .wx-p::before { content: none; }
       .date-cell .weather.wait { font-size: 6.5px; }
+      .day-link { margin-top: 4px; font-size: 7px; letter-spacing: 0; padding-bottom: 0; }
       .slot-cell { padding: 7px 6px; }
       .slot-tag { font-size: 7.5px; margin-bottom: 3px; }
       .tl-item { padding: 2.5px 0; font-size: 9px; line-height: 1.4; }
@@ -766,7 +785,7 @@
         <div class="index-item">
           <div class="k">FLIGHT · 01</div>
           <div class="v">OZ102 / OZ101</div>
-          <div class="d">ICN T2 09:00 → NRT T1 11:20 · 13:20 귀국</div>
+          <div class="d">ICN T2 09:00 → NRT T1 11:20 · 귀국 OZ101 13:55(35분 지연)</div>
         </div>
         <div class="index-item">
           <div class="k">PART 1 · 11/29–12/03</div>
@@ -812,16 +831,19 @@
           <div class="mm">11 /</div>
           <div class="dd-wrap"><span class="dd">29</span><span class="dow">SUN</span></div>
           <div class="weather"><span class="wx-ic">🌤️</span><span class="wx-t">5/13°</span><span class="wx-p">0%</span></div>
+          <a class="day-link" href="days/1129.html">일기 →</a>
         </div>
         <div class="slot-cell">
           <ul class="tl">
             <li class="tl-item"><span class="tl-body"><span class="tl-lead">인천공항 T2 출발</span><span class="tl-at">(09:00)</span></span></li>
-            <li class="tl-item"><span class="tl-body"><span class="tl-lead">나리타공항 T1 도착</span><span class="tl-at">(11:20)</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;N'EX</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">나리타공항 T1 도착</span><span class="tl-at">(11:20)</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;N'EX 왕복권 · 초록 스이카</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">N'EX 24호</span><span class="tl-at">(13:14 → 14:23)</span><span class="tl-lead"> 시나가와</span></span></li>
           </ul>
         </div>
         <div class="slot-cell">
           <ul class="tl">
-            <li class="tl-item"><span class="tl-body"><a class="tl-place" href="https://www.google.com/maps/search/?api=1&amp;query=NEWoMan+TAKANAWA+Tokyo" target="_blank" rel="noopener">뉴우먼 다카나와</a>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;쇼핑 · 식당가</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">그랜드 프린스 다카나와 체크인</span><span class="tl-at">(15:00)</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;가든뷰 디럭스 킹 · 웰컴 스파클링</span></span></li>
+            <li class="tl-item"><span class="tl-body"><a class="tl-place" href="https://www.google.com/maps/search/?api=1&amp;query=Myojinmaru+Takanawa" target="_blank" rel="noopener">묘진마루</a>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;늦은 점심 · 가다랑어 짚불구이·흙냄비밥</span></span></li>
           </ul>
         </div>
       </div>
@@ -831,6 +853,7 @@
           <div class="mm">11 /</div>
           <div class="dd-wrap"><span class="dd">30</span><span class="dow">MON</span></div>
           <div class="weather"><span class="wx-ic">☀️</span><span class="wx-t">5/15°</span><span class="wx-p">0%</span></div>
+          <a class="day-link" href="days/1130.html">일기 →</a>
         </div>
         <div class="slot-cell">
           <ul class="tl">
@@ -852,6 +875,7 @@
           <div class="mm">12 /</div>
           <div class="dd-wrap"><span class="dd">01</span><span class="dow">TUE</span></div>
           <div class="weather"><span class="wx-ic">☀️</span><span class="wx-t">6/19°</span><span class="wx-p">0%</span></div>
+          <a class="day-link" href="days/1201.html">일기 →</a>
         </div>
         <div class="slot-cell">
           <ul class="tl">
@@ -876,6 +900,7 @@
           <div class="mm">12 /</div>
           <div class="dd-wrap"><span class="dd">02</span><span class="dow">WED</span></div>
           <div class="weather"><span class="wx-ic">🌦️</span><span class="wx-t">11/17°</span><span class="wx-p">38%</span></div>
+          <a class="day-link" href="days/1202.html">일기 →</a>
         </div>
         <div class="slot-cell">
           <ul class="tl">
@@ -900,6 +925,7 @@
           <div class="mm">12 /</div>
           <div class="dd-wrap"><span class="dd">03</span><span class="dow">THU</span></div>
           <div class="weather"><span class="wx-ic">🌦️</span><span class="wx-t">10/19°</span><span class="wx-p">60%</span></div>
+          <a class="day-link" href="days/1203.html">일기 →</a>
         </div>
         <div class="slot-cell">
           <ul class="tl">
@@ -924,6 +950,7 @@
           <div class="mm">12 /</div>
           <div class="dd-wrap"><span class="dd">04</span><span class="dow">FRI</span></div>
           <div class="weather"><span class="wx-ic">🌤️</span><span class="wx-t">10/16°</span><span class="wx-p">0%</span></div>
+          <a class="day-link" href="days/1204.html">일기 →</a>
         </div>
         <div class="slot-cell">
           <ul class="tl">
@@ -947,15 +974,21 @@
           <div class="mm">12 /</div>
           <div class="dd-wrap"><span class="dd">05</span><span class="dow">SAT</span></div>
           <div class="weather"><span class="wx-ic">☀️</span><span class="wx-t">8/16°</span><span class="wx-p">0%</span></div>
+          <a class="day-link" href="days/1205.html">일기 →</a>
         </div>
         <div class="slot-cell">
           <ul class="tl">
-            <li class="tl-item tl-empty"><span class="tl-body"><span class="tl-dash">—</span>오전 일정 미정</span></li>
+            <li class="tl-item"><span class="tl-body"><a class="tl-place" href="https://www.google.com/maps/search/?api=1&amp;query=Gonokami+Seisakusho+Shinjuku" target="_blank" rel="noopener">고노카미 제작소</a>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;아점 · 새우 츠케멘 40분 대기</span></span></li>
+            <li class="tl-item"><span class="tl-body"><a class="tl-place" href="https://www.google.com/maps/search/?api=1&amp;query=Isetan+Shinjuku" target="_blank" rel="noopener">이세탄 신주쿠</a>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;본관·맨즈관 · 오라리 코트 각 1벌 · 5% 쿠폰·면세</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">이세탄 옥상 정원</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;에쉬레 부셰 피유테 · 신주쿠 한정</span></span></li>
           </ul>
         </div>
         <div class="slot-cell">
           <ul class="tl">
-            <li class="tl-item tl-empty"><span class="tl-body"><span class="tl-dash">—</span>오후 일정 미정</span></li>
+            <li class="tl-item"><span class="tl-body"><a class="tl-place" href="https://www.google.com/maps/search/?api=1&amp;query=LUMINE+Shinjuku+1" target="_blank" rel="noopener">루미네1</a>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;호쿠로쿠 소수이 빗 — 중국산이라 패스</span></span></li>
+            <li class="tl-item"><span class="tl-body"><a class="tl-place" href="https://www.google.com/maps/search/?api=1&amp;query=Tonkatsu+Hasegawa+Ryogoku" target="_blank" rel="noopener">돈카츠 하세가와</a>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;저녁 · 극상 로스·하세가와 돈카츠·생맥주</span></span></li>
+            <li class="tl-item"><span class="tl-body"><a class="tl-place" href="https://www.google.com/maps/search/?api=1&amp;query=Bic+Camera+AKIBA" target="_blank" rel="noopener">빅카메라 AKIBA</a>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;산토리 올드 양띠 에디션 · 용각산·정로환</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">세븐일레븐</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;하이볼·기린 한정 맥주 · 숙소 족욕</span></span></li>
           </ul>
         </div>
       </div>
@@ -965,29 +998,36 @@
           <div class="mm">12 /</div>
           <div class="dd-wrap"><span class="dd">06</span><span class="dow">SUN</span></div>
           <div class="weather"><span class="wx-ic">🌧️</span><span class="wx-t">11/18°</span><span class="wx-p">100%</span></div>
+          <a class="day-link" href="days/1206.html">일기 →</a>
         </div>
         <div class="slot-cell">
           <ul class="tl">
-            <li class="tl-item"><span class="tl-body"><span class="tl-lead">나리타공항 T1 이동</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;비즈니스 라운지</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">료고쿠 체크아웃</span><span class="tl-at">(09:15)</span><span class="tl-lead"> → 도쿄역 마루노우치 북구</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">N'EX 15호</span><span class="tl-at">(10:03 → 10:58)</span><span class="tl-lead"> 나리타공항 T1</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">나리타 T1 세관 키오스크</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;면세 환급 확인 · 수하물 위탁 전</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">아시아나 H 카운터</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;체크인 · 4F 에어포트몰</span></span></li>
           </ul>
         </div>
         <div class="slot-cell">
           <ul class="tl">
-            <li class="tl-item"><span class="tl-body"><span class="tl-lead">나리타공항 T1 출발</span><span class="tl-at">(13:20)</span><span class="tl-lead"> → 인천공항 T2</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">ANA 라운지</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;52번 게이트 · 카레·라멘·생맥주</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">46번 게이트</span><span class="tl-at">(13:19)</span>&#8203;<span class="tl-memo"><span class="tl-dot">·</span>&#8288;제4 사테라이트 · 무빙워크</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">OZ101 출발</span><span class="tl-at">(13:55 · 35분 지연)</span><span class="tl-lead"> → 인천 T2</span></span></li>
+            <li class="tl-item"><span class="tl-body"><span class="tl-lead">택시 귀가</span><span class="tl-at">(19:13)</span><span class="tl-lead"> 금호리버힐자이</span></span></li>
           </ul>
         </div>
       </div>
 
       <footer class="credits">
-        <div class="ck">CURATED SPOTS (CANDIDATES)</div>
-        <div class="cv">우에노 호류지 보물관 (다니구치 요시오) · 국립서양미술관 · 에도 도쿄 박물관</div>
+        <div class="ck">CURATED SPOTS · 다녀온 곳</div>
+        <div class="cv">호류지 보물관 (다니구치 요시오) · 도쿄도 현대미술관 · 21_21 DESIGN SIGHT · 국립신미술관</div>
 
         <section class="shop food">
           <div class="shop-head">
             <div class="ck">FOOD LIST</div>
             <div class="shop-note">EAT LIST · 9 ITEMS</div>
           </div>
-          <div class="food-lead">메뉴를 먼저 정해두고, 동선에 맞는 집에서 골라 먹는다.</div>
+          <div class="food-lead">메뉴를 먼저 정해 두고, 동선에 맞는 집에서 골라 먹었다.</div>
           <ol class="shop-grid">
             <li class="shop-item">
               <img class="shop-photo" src="assets/sticker-gyutan.png" alt="우설 네기시" width="52" height="52" loading="lazy">
@@ -1189,7 +1229,7 @@
           <span>TOKYO TRAVEL ARCHIVE · 2026 EDITION</span>
           <span class="cfoot-meta">
             <a class="wx-src" href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">&#xF8FF; Weather</a>
-            <span>UPDATED 2026.12.06</span>
+            <span>UPDATED 2026.12.07</span>
           </span>
         </div>
       </footer>

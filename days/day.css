@@ -1,0 +1,207 @@
+:root {
+  --paper: #F3EFE6;
+  --card: #FAF7F0;
+  --ink: #151719;
+  --sub: #575B60;
+  --muted: #9A968E;
+  --line: #D6D0C4;
+  --red: #B83B2B;
+  --teal: #2E524E;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 20px 12px 40px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+.sheet {
+  max-width: 760px;
+  margin: 0 auto;
+  border: 2px solid var(--ink);
+  padding: 5px;
+  background: var(--paper);
+}
+
+.sheet-inner {
+  border: 1px solid var(--line);
+  background: var(--card);
+  padding: 26px 30px 30px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--sub);
+  padding-bottom: 9px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.topbar .jp {
+  font-family: "Noto Serif KR", serif;
+  color: var(--red);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.back {
+  display: inline-block;
+  margin: 14px 0 22px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--sub);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+}
+
+.back:hover { color: var(--red); border-color: var(--red); }
+
+.day-head { padding-bottom: 18px; border-bottom: 1px solid var(--ink); }
+
+.dayno {
+  font-family: "Noto Serif KR", serif;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  color: var(--red);
+}
+
+.dayno .of { color: var(--muted); margin-left: 6px; letter-spacing: 0.1em; }
+
+.day-head h1 {
+  font-family: "Noto Serif KR", serif;
+  font-size: clamp(27px, 5vw, 38px);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin: 10px 0 12px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  font-size: 11.5px;
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+
+.meta .sep { color: var(--line); }
+.meta .wx { color: var(--ink); }
+.meta .place { color: var(--teal); letter-spacing: 0.04em; }
+
+.lede {
+  font-family: "Noto Serif KR", serif;
+  font-size: 15px;
+  line-height: 1.85;
+  color: #33363a;
+  padding: 22px 0 4px;
+}
+
+.block {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  gap: 16px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.block:last-of-type { border-bottom: none; }
+
+.when {
+  font-size: 11px;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: var(--red);
+  font-weight: 500;
+}
+
+.block h2 {
+  font-family: "Noto Serif KR", serif;
+  font-size: 17.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 9px;
+}
+
+.block p {
+  font-size: 13.5px;
+  line-height: 1.95;
+  color: #2b2e31;
+}
+
+.block p + p { margin-top: 9px; }
+
+.block .jp {
+  font-family: "Noto Serif KR", serif;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.note {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-left: 2px solid var(--line);
+  background: var(--paper);
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--sub);
+}
+
+.note b { color: var(--ink); font-weight: 600; }
+
+.daynav {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 2px solid var(--ink);
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+}
+
+.daynav a {
+  text-decoration: none;
+  color: var(--sub);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+}
+
+.daynav a:hover { color: var(--red); border-color: var(--red); }
+
+.foot {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+@media (max-width: 620px) {
+  body { padding: 12px 8px 28px; }
+  .sheet-inner { padding: 20px 16px 22px; }
+  .topbar { font-size: 8.5px; letter-spacing: 0.08em; }
+  .block { grid-template-columns: 1fr; gap: 4px; padding: 18px 0; }
+  .when { font-size: 10.5px; }
+  .block h2 { font-size: 16px; margin-bottom: 7px; }
+  .block p { font-size: 13px; line-height: 1.9; }
+  .lede { font-size: 14px; }
+}
