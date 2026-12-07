@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>TOKYO 2026 — og:image</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #F3EFE6;
+      --ink: #151719;
+      --sub: #575B60;
+      --muted: #9A968E;
+      --line: #D6D0C4;
+      --red: #B83B2B;
+    }
+    html, body { margin: 0; padding: 0; }
+    body {
+      width: 1200px;
+      height: 630px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Noto Sans KR", -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+    .frame {
+      position: absolute;
+      top: 24px; left: 24px; right: 24px; bottom: 24px;
+      border: 2px solid var(--ink);
+      padding: 5px;
+    }
+    .inner {
+      border: 1px solid var(--line);
+      height: 100%;
+      padding: 26px 40px 24px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      color: var(--sub);
+      padding-bottom: 11px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .top .jp { letter-spacing: 0.12em; color: var(--ink); }
+    .title {
+      font-family: "Noto Serif KR", serif;
+      font-weight: 700;
+      font-size: 122px;
+      line-height: 0.98;
+      letter-spacing: -0.025em;
+      margin-top: 30px;
+    }
+    .subtitle {
+      font-family: "Noto Serif KR", serif;
+      font-size: 41px;
+      font-weight: 600;
+      letter-spacing: 0.26em;
+      margin-top: 12px;
+      color: var(--ink);
+    }
+    .rule {
+      margin-top: auto;
+      height: 1px;
+      background: var(--ink);
+      opacity: 0.55;
+    }
+    .dates {
+      font-family: "Noto Serif KR", serif;
+      font-size: 27px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      margin-top: 18px;
+    }
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-top: 12px;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      color: var(--sub);
+    }
+    .meta .route { color: var(--red); font-weight: 500; letter-spacing: 0.12em; }
+    .stamp {
+      position: absolute;
+      right: 40px;
+      bottom: 150px;
+      width: 84px;
+      height: 84px;
+      border: 2px solid var(--red);
+      color: var(--red);
+      font-family: "Noto Serif KR", serif;
+      font-size: 27px;
+      line-height: 38px;
+      text-align: center;
+      padding-top: 3px;
+      letter-spacing: 0.02em;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="inner">
+      <div class="top">
+        <span>ISSUE NO. 01 &nbsp;·&nbsp; ARCHITECTURAL &amp; LOCAL JOURNEY</span>
+        <span class="jp">東京 2026 / 7 NIGHTS 8 DAYS</span>
+      </div>
+
+      <div class="title">TOKYO 2026</div>
+      <div class="subtitle">東京 7 NIGHTS 8 DAYS</div>
+
+      <div class="stamp">東京<br />紀行</div>
+
+      <div class="rule"></div>
+      <div class="dates">2026. 11. 29 SUN — 12. 06 SUN</div>
+      <div class="meta">
+        <span>TAKANAWA 4N &nbsp;→&nbsp; RYOGOKU 3N &nbsp;·&nbsp; FOR TWO</span>
+        <span class="route">ASIANA BUSINESS &nbsp;OZ102 / OZ101</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
