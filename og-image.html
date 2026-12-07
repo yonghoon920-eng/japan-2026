@@ -17,6 +17,7 @@
     }
     html, body { margin: 0; padding: 0; }
     body {
+      position: relative;
       width: 1200px;
       height: 630px;
       background: var(--paper);
@@ -27,11 +28,14 @@
     }
     .frame {
       position: absolute;
-      top: 24px; left: 24px; right: 24px; bottom: 24px;
+      top: 24px; left: 24px;
+      width: 1152px; height: 582px;
+      box-sizing: border-box;
       border: 2px solid var(--ink);
       padding: 5px;
     }
     .inner {
+      box-sizing: border-box;
       border: 1px solid var(--line);
       height: 100%;
       padding: 26px 40px 24px;
@@ -53,17 +57,17 @@
     .title {
       font-family: "Noto Serif KR", serif;
       font-weight: 700;
-      font-size: 122px;
+      font-size: 150px;
       line-height: 0.98;
       letter-spacing: -0.025em;
-      margin-top: 30px;
+      margin-top: 34px;
     }
     .subtitle {
       font-family: "Noto Serif KR", serif;
-      font-size: 41px;
+      font-size: 44px;
       font-weight: 600;
       letter-spacing: 0.26em;
-      margin-top: 12px;
+      margin-top: 14px;
       color: var(--ink);
     }
     .rule {
